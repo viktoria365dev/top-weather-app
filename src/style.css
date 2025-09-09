@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #dfe9f3 0%, #eef2f3 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* ---------- App Container ---------- */
+.app {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  max-width: 1000px;
+  width: 100%;
+  transition: box-shadow 0.3s ease;
+  margin: 0 1rem;
+  box-sizing: border-box;
+}
+
+.app:hover {
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- Weather Section ---------- */
+.weather-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+#today,
+#weather-info {
+  text-align: center;
+}
+
+#weather-info h2 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  color: #222;
+}
+
+#weather-info p {
+  margin: 0.25rem 0;
+  color: #555;
+}
+
+/* ---------- Forecast Grid ---------- */
+.forecast-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.forecast-card {
+  background: #f9fafc;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.forecast-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.forecast-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+.forecast-card p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* ---------- Toggle ---------- */
+.unit-toggle {
+  margin: 1rem 0;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.unit-toggle input {
+  margin-right: 0.5rem;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-height: 700px) {
+  body {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 500px) {
+  .forecast-container {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+  #search-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  #search-form input,
+  #search-form button {
+    width: 100%;
+  }
+}

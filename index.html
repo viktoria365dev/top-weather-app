@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div id="today">
+        <h1>Weather App</h1>
+        <form id="search-form">
+          <input
+            type="text"
+            id="city-input"
+            placeholder="Enter city"
+            required
+          />
+          <button type="submit">Search</button>
+        </form>
+
+        <div class="unit-toggle">
+          <label>
+            <input type="checkbox" id="unit-toggle" />
+            Show in °F
+          </label>
+        </div>
+      </div>
+
+      <section class="weather-section">
+        <div id="weather-info"></div>
+
+        <div id="forecast" class="forecast-container"></div>
+      </section>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
